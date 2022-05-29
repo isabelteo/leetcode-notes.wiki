@@ -5,4 +5,4 @@
 ### Arrays
 * [Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
 * [Maximum Subarray](https://github.com/isabelteo/leetcode-notes/wiki/Maximum-Subarray)
-* [Two Sum]()
+* [Two Sum](https://github.com/isabelteo/leetcode-notes/wiki/Two-Sum)
