@@ -2,4 +2,6 @@
 
 ## Data Structure Study Plan 
 
-Day 1: [Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
+### Arrays
+[Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
+[Maximum Subarray](https://github.com/isabelteo/leetcode-notes/wiki/Maximum-Subarray)
