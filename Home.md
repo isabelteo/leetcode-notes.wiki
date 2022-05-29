@@ -3,5 +3,5 @@
 ## Data Structure Study Plan 
 
 ### Arrays
-[Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
-[Maximum Subarray](https://github.com/isabelteo/leetcode-notes/wiki/Maximum-Subarray)
+* [Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
+* [Maximum Subarray](https://github.com/isabelteo/leetcode-notes/wiki/Maximum-Subarray)
