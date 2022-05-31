@@ -6,3 +6,4 @@
 * [Contain Duplicates](https://github.com/isabelteo/leetcode-notes/wiki/Contain-Duplicates)
 * [Maximum Subarray](https://github.com/isabelteo/leetcode-notes/wiki/Maximum-Subarray)
 * [Two Sum](https://github.com/isabelteo/leetcode-notes/wiki/Two-Sum)
+* [Intersection of Two Arrays II](https://github.com/isabelteo/leetcode-notes/wiki/Intersection-of-Two-Arrays-II)
