@@ -8,3 +8,9 @@
 * [Two Sum](https://github.com/isabelteo/leetcode-notes/wiki/Two-Sum)
 * [Intersection of Two Arrays II](https://github.com/isabelteo/leetcode-notes/wiki/Intersection-of-Two-Arrays-II)
 * [Best Time To Sell Stock](https://github.com/isabelteo/leetcode-notes/wiki/Best-Time-To-Sell-Stocks)
+
+## Algorithms Study Plan
+
+* [Binary Search]()
+
+
