@@ -11,6 +11,6 @@
 
 ## Algorithms Study Plan
 
-* [Binary Search]()
+* [Binary Search](https://github.com/isabelteo/leetcode-notes/wiki/Binary-Search)
 
 
