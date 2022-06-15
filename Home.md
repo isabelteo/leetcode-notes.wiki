@@ -11,6 +11,8 @@
 
 ## Algorithms Study Plan
 
+## Binary Search
 * [Binary Search, First Bad Version, Find Insert Position](https://github.com/isabelteo/leetcode-notes/wiki/Binary-Search)
+## Two Pointer
 * [Squares of Sorted Array](https://github.com/isabelteo/leetcode-notes/wiki/Squares-of-Sorted-Array)
-
+* [Rotate Array]()
