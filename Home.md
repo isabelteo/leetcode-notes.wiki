@@ -12,5 +12,5 @@
 ## Algorithms Study Plan
 
 * [Binary Search, First Bad Version, Find Insert Position](https://github.com/isabelteo/leetcode-notes/wiki/Binary-Search)
-* [Squares of Sorted Array]()
+* [Squares of Sorted Array](https://github.com/isabelteo/leetcode-notes/wiki/Squares-of-Sorted-Array)
 
