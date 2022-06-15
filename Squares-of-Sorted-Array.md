@@ -77,6 +77,8 @@ class Solution {
 
 # Javascript Solution
 
+[From: bt4r9](https://leetcode.com/problems/squares-of-a-sorted-array/discuss/285251/Javascript-two-pointers-solution)
+
 ```javascript
 /**
  * @param {number[]} A
